@@ -18,3 +18,9 @@ Auto-loot options only work when the game's own auto-loot is off.
 ## Considerations
 - The vendor value takes the whole stack into account (price × quantity)
 - Works with the default Blizzard loot window (not with loot replacements such as ElvUI or XLoot)
+
+## Support
+
+If this addon has been useful to you, you can say thanks with a coffee! ☕
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/naeriam)
